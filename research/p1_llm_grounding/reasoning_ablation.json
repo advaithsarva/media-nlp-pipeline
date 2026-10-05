@@ -1,0 +1,20 @@
+{
+  "low": {
+    "n": 15,
+    "completion_rate": 1.0,
+    "offset_accuracy": 0.5,
+    "mean_tokens_per_call": 855.8666666666667
+  },
+  "medium": {
+    "n": 15,
+    "completion_rate": 0.6666666666666666,
+    "offset_accuracy": 0.5757575757575758,
+    "mean_tokens_per_call": 4022.133333333333
+  },
+  "high": {
+    "n": 15,
+    "completion_rate": 0.0,
+    "offset_accuracy": null,
+    "mean_tokens_per_call": 5355.2
+  }
+}

@@ -164,6 +164,7 @@ def main():
         ("qwen_main", HERE / "raw_qwen_main.jsonl"),
         ("groq_main", HERE / "raw_groq_main.jsonl"),
         ("groq20b_main", HERE / "raw_groq20b_main.jsonl"),
+        ("xkiro_main", HERE / "raw_xkiro_main.jsonl"),
     ]:
         r = score_run(path, corpus)
         if r:
@@ -176,6 +177,7 @@ def main():
         ("qwen_instability", HERE / "raw_qwen_instability.jsonl"),
         ("groq_instability", HERE / "raw_groq_instability.jsonl"),
         ("groq20b_instability", HERE / "raw_groq20b_instability.jsonl"),
+        ("xkiro_instability", HERE / "raw_xkiro_instability.jsonl"),
     ]:
         r = score_instability(path, corpus)
         if r:

@@ -34,5 +34,14 @@
     "recovery_rate": 0.9827586206896551,
     "n_ambiguous_multi_occurrence": 0,
     "ambiguous_rate_of_recovered": 0.0
+  },
+  "xkiro_main": {
+    "n_quotes": 206,
+    "n_recovered_exact": 204,
+    "n_recovered_normalized_fallback": 2,
+    "n_unrecoverable": 0,
+    "recovery_rate": 1.0,
+    "n_ambiguous_multi_occurrence": 2,
+    "ambiguous_rate_of_recovered": 0.009708737864077669
   }
 }

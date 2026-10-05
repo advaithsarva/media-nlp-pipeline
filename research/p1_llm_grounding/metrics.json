@@ -50,6 +50,18 @@
       "cross_sentence_splice_or_partial_match": 1
     }
   },
+  "xkiro_main": {
+    "n_responses": 50,
+    "n_parse_failed": 1,
+    "n_quotes": 206,
+    "verbatim_rate": 0.9902912621359223,
+    "normalized_rate": 1.0,
+    "offset_accuracy": 0.03414634146341464,
+    "offset_checkable_rate": 0.9951456310679612,
+    "failure_taxonomy": {
+      "boundary_or_punctuation_drift": 2
+    }
+  },
   "flashlite_instability": {
     "n_passages": 20,
     "n_unstable": 12,
@@ -67,6 +79,11 @@
   },
   "groq20b_instability": {
     "n_passages": 1,
+    "n_unstable": 0,
+    "instability_rate": 0.0
+  },
+  "xkiro_instability": {
+    "n_passages": 20,
     "n_unstable": 0,
     "instability_rate": 0.0
   }

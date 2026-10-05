@@ -1,0 +1,5 @@
+{
+  "claimed_model": "qwen/qwen3-max:free",
+  "self_report_raw": "{\"provider\": \"Alibaba Cloud\", \"model_family\": \"Qwen3.8\", \"knowledge_cutoff\": \"2026-01\"}",
+  "returned_model_field": "qwen/qwen3-max:free"
+}

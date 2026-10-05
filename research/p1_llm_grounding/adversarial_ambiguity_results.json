@@ -1,0 +1,17 @@
+{
+  "n_candidates": 230,
+  "decoy_after_easy": {
+    "n": 230,
+    "n_correct_span": 230,
+    "n_wrong_span": 0,
+    "accuracy": 1.0,
+    "flagged_ambiguous_rate": 1.0
+  },
+  "decoy_before_adversarial": {
+    "n": 230,
+    "n_correct_span": 0,
+    "n_wrong_span": 230,
+    "accuracy": 0.0,
+    "flagged_ambiguous_rate": 1.0
+  }
+}
